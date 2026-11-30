@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">أساسيات الشبكات</string>
+    <string name="lesson_title">ما هو عنوان الـ IP؟</string>
+    <string name="lesson_content">عنوان الـ IP هو رقم فريد يحدد هوية الجهاز داخل الشبكة. يشبه عنوان البيت، فهو يخبر الأجهزة الأخرى إلى أين ترسل البيانات. تبدو عناوين IPv4 مثل 192.168.1.1، ويجب أن يكون لكل جهاز في الشبكة نفسها عنوان مختلف.</string>
+    <string name="language_label">Language</string>
+    <string name="size_label">Text Size</string>
+    <string name="english">English</string>
+    <string name="arabic">Arabic</string>
+    <string name="small">Small</string>
+    <string name="medium">Medium</string>
+    <string name="large">Large</string>
+</resources>

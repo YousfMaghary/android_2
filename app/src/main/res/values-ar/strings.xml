@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">NetBasics</string>
+    <string name="lesson_title">What is an IP Address?</string>
+    <string name="lesson_content">An IP address is a unique number that identifies a device on a network. It works like a home address: it tells other devices where to send data. IPv4 addresses look like 192.168.1.1, and every device in the same network must have a different address.</string>
+    <string name="language_label">اللغة</string>
+    <string name="size_label">حجم الخط</string>
+    <string name="english">English</string>
+    <string name="arabic">العربية</string>
+    <string name="small">صغير</string>
+    <string name="medium">متوسط</string>
+    <string name="large">كبير</string>
+</resources>
